@@ -1,0 +1,2 @@
+# Standard library only (tkinter, re, ast, datetime, unittest)
+# Optional: pytest>=8.0.0 for running tests with pytest
